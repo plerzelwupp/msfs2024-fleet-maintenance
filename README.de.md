@@ -1,5 +1,7 @@
 # MSFS 2024 Flottenwartung
 
+![MSFS 2024 Flottenwartung](images/poster.jpg)
+
 **Check-up, Wartung und Waschen für alle Firmen im Karrieremodus in einem Durchgang – ohne OCR, ohne feste Mauspositionen.**
 
 [![Neueste Version](https://img.shields.io/github/v/release/plerzelwupp/msfs2024-fleet-maintenance?label=download)](https://github.com/plerzelwupp/msfs2024-fleet-maintenance/releases/latest)
@@ -45,6 +47,9 @@ Die exe baut GitHub Actions automatisch aus dem Quellcode in diesem Repository (
 
 ## Bedienung
 
+![Das Tool-Fenster während eines Probelaufs (englische Oberfläche)](images/screenshot-tool.jpg)
+
+
 1. Sim starten, Karrieremodus öffnen und ins **Hauptquartier** gehen (*Meine Unternehmen → Übersicht über Unternehmen*).
 2. `MSFS-Flottenwartung.exe` starten.
 3. **Verbinden & Firmen laden** – die Firmenliste wird einmal durchgescrollt, alle Firmen erscheinen mit Häkchen.
@@ -52,6 +57,8 @@ Die exe baut GitHub Actions automatisch aus dem Quellcode in diesem Repository (
 5. Beim ersten Mal **Probelauf** angehakt lassen: Es wird nur gelesen, am Ende stehen die geschätzten Kosten. Wartungen, die erst nach dem Check-up sichtbar werden, sind darin nicht enthalten – der echte Lauf kostet meist mehr.
 6. Für den echten Lauf den Probelauf abhaken und **Start** drücken. Optional: **Jede Aktion einzeln bestätigen** – vor jedem Check-up, jeder Wartung und jedem Waschen erscheint eine Rückfrage mit Flugzeug und Preis (*Ja* = ausführen, *Nein* = überspringen, *Abbrechen* = Lauf nach diesem Flugzeug beenden).
 7. Während des Laufs **im Sim nichts anklicken**. **Abbrechen** ist jederzeit möglich: Das aktuelle Flugzeug wird noch fertig bearbeitet, dann geht es zurück ins Hauptquartier.
+
+![Das Tool neben der Wartungsseite des Sims (englischer Sim)](images/screenshot-in-sim.jpg)
 
 Am Ende kommt eine Zusammenfassung (Check-ups, Wartungen, Wäschen, ausgegebene Credits). Die Sprache des Tools (Deutsch/Englisch) lässt sich oben rechts umschalten; beim Start gilt die Windows-Sprache.
 

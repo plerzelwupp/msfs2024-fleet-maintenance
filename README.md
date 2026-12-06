@@ -1,5 +1,7 @@
 # MSFS 2024 Fleet Maintenance
 
+![MSFS 2024 Fleet Maintenance](images/poster.jpg)
+
 **Check-up, maintenance and wash for all your career-mode companies in one run – no OCR, no fixed mouse positions.**
 
 [![Latest release](https://img.shields.io/github/v/release/plerzelwupp/msfs2024-fleet-maintenance?label=download)](https://github.com/plerzelwupp/msfs2024-fleet-maintenance/releases/latest)
@@ -45,6 +47,9 @@ The exe is built automatically by GitHub Actions from the source code in this re
 
 ## How to use
 
+![The tool window during a dry run](images/screenshot-tool.jpg)
+
+
 1. Start the sim, open the career mode and go to the **Headquarters** (the overview of all your companies).
 2. Start `MSFS-Flottenwartung.exe`.
 3. Click **Connect & load companies** – the company list is scrolled through once and all companies appear with a tick box.
@@ -52,6 +57,8 @@ The exe is built automatically by GitHub Actions from the source code in this re
 5. The first time, leave **Dry run** ticked: the tool only reads and shows the estimated cost at the end. Maintenance that only shows after the check-up is not included, so the real run usually costs more.
 6. For the real run, untick Dry run and press **Start**. Optional: **Confirm every single action** – a prompt with aircraft and price appears before every check-up, maintenance and wash (*Yes* = run it, *No* = skip, *Cancel* = end the run after this aircraft).
 7. During the run, **do not click anything in the sim**. **Cancel** is possible at any time: the current aircraft is finished first, then the tool returns to the Headquarters.
+
+![The tool next to the sim's aircraft management page (English sim)](images/screenshot-in-sim.jpg)
 
 At the end you get a summary (check-ups, maintenance, washes, credits spent). The tool language (English/German) can be switched at the top right; it starts in your Windows language.
 
